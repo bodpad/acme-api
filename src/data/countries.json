@@ -1,0 +1,482 @@
+[
+  {
+    "code": "US",
+    "name": "United States",
+    "currency": "USD",
+    "vatRate": 0.0,
+    "vatIncludedInPrice": false,
+    "shipping": {
+      "standardDays": 7,
+      "expressDays": 3,
+      "flatFeeCents": 0
+    }
+  },
+  {
+    "code": "GB",
+    "name": "United Kingdom",
+    "currency": "GBP",
+    "vatRate": 0.2,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 5,
+      "expressDays": 1,
+      "flatFeeCents": 0
+    }
+  },
+  {
+    "code": "DE",
+    "name": "Germany",
+    "currency": "EUR",
+    "vatRate": 0.19,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 8,
+      "expressDays": 2,
+      "flatFeeCents": 0
+    }
+  },
+  {
+    "code": "FR",
+    "name": "France",
+    "currency": "EUR",
+    "vatRate": 0.2,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 5,
+      "expressDays": 1,
+      "flatFeeCents": 1299
+    }
+  },
+  {
+    "code": "IT",
+    "name": "Italy",
+    "currency": "EUR",
+    "vatRate": 0.22,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 8,
+      "expressDays": 1,
+      "flatFeeCents": 1299
+    }
+  },
+  {
+    "code": "ES",
+    "name": "Spain",
+    "currency": "EUR",
+    "vatRate": 0.21,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 3,
+      "expressDays": 1,
+      "flatFeeCents": 1299
+    }
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "currency": "EUR",
+    "vatRate": 0.21,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 2,
+      "expressDays": 3,
+      "flatFeeCents": 1299
+    }
+  },
+  {
+    "code": "BE",
+    "name": "Belgium",
+    "currency": "EUR",
+    "vatRate": 0.21,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 8,
+      "expressDays": 1,
+      "flatFeeCents": 499
+    }
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "currency": "EUR",
+    "vatRate": 0.2,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 2,
+      "expressDays": 3,
+      "flatFeeCents": 499
+    }
+  },
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "currency": "SEK",
+    "vatRate": 0.25,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 6,
+      "expressDays": 2,
+      "flatFeeCents": 499
+    }
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "currency": "DKK",
+    "vatRate": 0.25,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 3,
+      "expressDays": 3,
+      "flatFeeCents": 799
+    }
+  },
+  {
+    "code": "NO",
+    "name": "Norway",
+    "currency": "NOK",
+    "vatRate": 0.25,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 4,
+      "expressDays": 1,
+      "flatFeeCents": 1299
+    }
+  },
+  {
+    "code": "FI",
+    "name": "Finland",
+    "currency": "EUR",
+    "vatRate": 0.24,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 5,
+      "expressDays": 2,
+      "flatFeeCents": 0
+    }
+  },
+  {
+    "code": "PL",
+    "name": "Poland",
+    "currency": "PLN",
+    "vatRate": 0.23,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 3,
+      "expressDays": 3,
+      "flatFeeCents": 0
+    }
+  },
+  {
+    "code": "CZ",
+    "name": "Czechia",
+    "currency": "CZK",
+    "vatRate": 0.21,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 5,
+      "expressDays": 2,
+      "flatFeeCents": 1299
+    }
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "currency": "EUR",
+    "vatRate": 0.23,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 8,
+      "expressDays": 2,
+      "flatFeeCents": 999
+    }
+  },
+  {
+    "code": "IE",
+    "name": "Ireland",
+    "currency": "EUR",
+    "vatRate": 0.23,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 9,
+      "expressDays": 2,
+      "flatFeeCents": 799
+    }
+  },
+  {
+    "code": "CH",
+    "name": "Switzerland",
+    "currency": "CHF",
+    "vatRate": 0.081,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 5,
+      "expressDays": 1,
+      "flatFeeCents": 499
+    }
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "currency": "CAD",
+    "vatRate": 0.05,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 3,
+      "expressDays": 3,
+      "flatFeeCents": 799
+    }
+  },
+  {
+    "code": "AU",
+    "name": "Australia",
+    "currency": "AUD",
+    "vatRate": 0.1,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 9,
+      "expressDays": 2,
+      "flatFeeCents": 999
+    }
+  },
+  {
+    "code": "NZ",
+    "name": "New Zealand",
+    "currency": "NZD",
+    "vatRate": 0.15,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 6,
+      "expressDays": 3,
+      "flatFeeCents": 0
+    }
+  },
+  {
+    "code": "JP",
+    "name": "Japan",
+    "currency": "JPY",
+    "vatRate": 0.1,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 3,
+      "expressDays": 3,
+      "flatFeeCents": 999
+    }
+  },
+  {
+    "code": "SG",
+    "name": "Singapore",
+    "currency": "SGD",
+    "vatRate": 0.09,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 4,
+      "expressDays": 2,
+      "flatFeeCents": 499
+    }
+  },
+  {
+    "code": "IN",
+    "name": "India",
+    "currency": "INR",
+    "vatRate": 0.18,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 9,
+      "expressDays": 2,
+      "flatFeeCents": 0
+    }
+  },
+  {
+    "code": "BR",
+    "name": "Brazil",
+    "currency": "BRL",
+    "vatRate": 0.17,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 3,
+      "expressDays": 3,
+      "flatFeeCents": 1299
+    }
+  },
+  {
+    "code": "MX",
+    "name": "Mexico",
+    "currency": "MXN",
+    "vatRate": 0.16,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 7,
+      "expressDays": 2,
+      "flatFeeCents": 799
+    }
+  },
+  {
+    "code": "ZA",
+    "name": "South Africa",
+    "currency": "ZAR",
+    "vatRate": 0.15,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 9,
+      "expressDays": 3,
+      "flatFeeCents": 999
+    }
+  },
+  {
+    "code": "AE",
+    "name": "United Arab Emirates",
+    "currency": "AED",
+    "vatRate": 0.05,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 3,
+      "expressDays": 1,
+      "flatFeeCents": 799
+    }
+  },
+  {
+    "code": "KR",
+    "name": "South Korea",
+    "currency": "KRW",
+    "vatRate": 0.1,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 9,
+      "expressDays": 3,
+      "flatFeeCents": 0
+    }
+  },
+  {
+    "code": "HU",
+    "name": "Hungary",
+    "currency": "HUF",
+    "vatRate": 0.27,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 2,
+      "expressDays": 3,
+      "flatFeeCents": 799
+    }
+  },
+  {
+    "code": "RO",
+    "name": "Romania",
+    "currency": "RON",
+    "vatRate": 0.19,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 9,
+      "expressDays": 2,
+      "flatFeeCents": 999
+    }
+  },
+  {
+    "code": "GR",
+    "name": "Greece",
+    "currency": "EUR",
+    "vatRate": 0.24,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 7,
+      "expressDays": 1,
+      "flatFeeCents": 999
+    }
+  },
+  {
+    "code": "EE",
+    "name": "Estonia",
+    "currency": "EUR",
+    "vatRate": 0.22,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 7,
+      "expressDays": 1,
+      "flatFeeCents": 1299
+    }
+  },
+  {
+    "code": "LV",
+    "name": "Latvia",
+    "currency": "EUR",
+    "vatRate": 0.21,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 3,
+      "expressDays": 2,
+      "flatFeeCents": 0
+    }
+  },
+  {
+    "code": "LT",
+    "name": "Lithuania",
+    "currency": "EUR",
+    "vatRate": 0.21,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 5,
+      "expressDays": 2,
+      "flatFeeCents": 499
+    }
+  },
+  {
+    "code": "SK",
+    "name": "Slovakia",
+    "currency": "EUR",
+    "vatRate": 0.2,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 5,
+      "expressDays": 2,
+      "flatFeeCents": 999
+    }
+  },
+  {
+    "code": "SI",
+    "name": "Slovenia",
+    "currency": "EUR",
+    "vatRate": 0.22,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 9,
+      "expressDays": 1,
+      "flatFeeCents": 499
+    }
+  },
+  {
+    "code": "HR",
+    "name": "Croatia",
+    "currency": "EUR",
+    "vatRate": 0.25,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 9,
+      "expressDays": 2,
+      "flatFeeCents": 1299
+    }
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaria",
+    "currency": "BGN",
+    "vatRate": 0.2,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 6,
+      "expressDays": 1,
+      "flatFeeCents": 999
+    }
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "currency": "EUR",
+    "vatRate": 0.17,
+    "vatIncludedInPrice": true,
+    "shipping": {
+      "standardDays": 6,
+      "expressDays": 3,
+      "flatFeeCents": 999
+    }
+  }
+]
