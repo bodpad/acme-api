@@ -19,6 +19,19 @@ router.get('/', async (req, res, next) => {
   }
 });
 
+router.get('/search', async (req, res, next) => {
+  try {
+    const name = req.query.name || '';
+    const sql =
+      "SELECT o.id, o.status, c.name FROM orders o JOIN customers c ON c.id = o.customer_id " +
+      "WHERE c.name ILIKE '%" + name + "%' ORDER BY o.created_at DESC LIMIT 50";
+    const { rows } = await db.query(sql);
+    res.json(rows);
+  } catch (err) {
+    next(err);
+  }
+});
+
 router.get('/:id', async (req, res, next) => {
   try {
     const { rows } = await db.query('SELECT * FROM orders WHERE id = $1', [req.params.id]);
