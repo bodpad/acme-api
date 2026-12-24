@@ -3,6 +3,7 @@
 const express = require('express');
 const db = require('../db');
 const { paginate } = require('../lib/paginate');
+const { validate, required, nonEmptyArray } = require('../middleware/validate');
 
 const router = express.Router();
 
@@ -29,12 +30,9 @@ router.get('/:id', async (req, res, next) => {
   }
 });
 
-router.post('/', async (req, res, next) => {
+router.post('/', validate({ customerId: required, items: nonEmptyArray }), async (req, res, next) => {
   try {
     const { customerId, items } = req.body;
-    if (!customerId || !Array.isArray(items) || items.length === 0) {
-      return res.status(400).json({ error: 'customerId and items are required' });
-    }
     const { rows } = await db.query(
       'INSERT INTO orders (customer_id, items, status) VALUES ($1, $2, $3) RETURNING id',
       [customerId, JSON.stringify(items), 'new'],
