@@ -2,6 +2,7 @@
 
 const express = require('express');
 const db = require('../db');
+const { validate, required, email } = require('../middleware/validate');
 
 const router = express.Router();
 
@@ -15,13 +16,12 @@ router.get('/:id', async (req, res, next) => {
   }
 });
 
-router.post('/', async (req, res, next) => {
+router.post('/', validate({ name: required, email }), async (req, res, next) => {
   try {
-    const { name, email } = req.body;
-    if (!name || !email) return res.status(400).json({ error: 'name and email are required' });
+    const { name, email: address } = req.body;
     const { rows } = await db.query(
       'INSERT INTO customers (name, email) VALUES ($1, $2) RETURNING id',
-      [name, email],
+      [name, address],
     );
     res.status(201).json({ id: rows[0].id });
   } catch (err) {
