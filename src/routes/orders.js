@@ -3,6 +3,7 @@
 const express = require('express');
 const db = require('../db');
 const { paginate } = require('../lib/paginate');
+const payments = require('../lib/payments');
 
 const router = express.Router();
 
@@ -40,6 +41,18 @@ router.post('/', async (req, res, next) => {
       [customerId, JSON.stringify(items), 'new'],
     );
     res.status(201).json({ id: rows[0].id });
+  } catch (err) {
+    next(err);
+  }
+});
+
+router.post('/:id/refund', async (req, res, next) => {
+  try {
+    const { rows } = await db.query('SELECT payment_intent_id FROM orders WHERE id = $1', [req.params.id]);
+    if (rows.length === 0) return res.status(404).json({ error: 'Order not found' });
+    await payments.refund(rows[0].payment_intent_id);
+    await db.query("UPDATE orders SET status = 'refunded' WHERE id = $1", [req.params.id]);
+    res.json({ ok: true });
   } catch (err) {
     next(err);
   }
