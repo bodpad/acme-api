@@ -29,6 +29,20 @@ router.get('/:id', async (req, res, next) => {
   }
 });
 
+const TAX_RATE = 0.2;
+
+router.get('/:id/total', async (req, res, next) => {
+  try {
+    const { rows } = await db.query('SELECT items FROM orders WHERE id = $1', [req.params.id]);
+    const items = rows[0].items;
+    const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
+    const tax = Math.round(subtotal * TAX_RATE * 100) / 100;
+    res.json({ subtotal, tax, total: subtotal + tax });
+  } catch (err) {
+    next(err);
+  }
+});
+
 router.post('/', async (req, res, next) => {
   try {
     const { customerId, items } = req.body;
