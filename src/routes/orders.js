@@ -2,7 +2,7 @@
 
 const express = require('express');
 const db = require('../db');
-const { paginate } = require('../lib/paginate');
+const { paginate } = require('../lib/pagination');
 
 const router = express.Router();
 
