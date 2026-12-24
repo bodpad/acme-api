@@ -1,6 +1,6 @@
 # acme-api
 
-Orders and customers API behind the Acme Widgets shop and mobile app.
+Orders and customers API that powers the Acme Widgets shop and mobile app.
 
 ```bash
 npm install
