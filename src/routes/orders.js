@@ -3,6 +3,7 @@
 const express = require('express');
 const db = require('../db');
 const { paginate } = require('../lib/paginate');
+const { applyDiscount } = require('../lib/discounts');
 
 const router = express.Router();
 
@@ -40,6 +41,18 @@ router.post('/', async (req, res, next) => {
       [customerId, JSON.stringify(items), 'new'],
     );
     res.status(201).json({ id: rows[0].id });
+  } catch (err) {
+    next(err);
+  }
+});
+
+router.post('/:id/discount', async (req, res, next) => {
+  try {
+    const { rows } = await db.query('SELECT total_cents FROM orders WHERE id = $1', [req.params.id]);
+    if (rows.length === 0) return res.status(404).json({ error: 'Order not found' });
+    const total = applyDiscount(rows[0].total_cents, req.body.code);
+    await db.query('UPDATE orders SET total_cents = $1 WHERE id = $2', [total, req.params.id]);
+    res.json({ totalCents: total });
   } catch (err) {
     next(err);
   }
